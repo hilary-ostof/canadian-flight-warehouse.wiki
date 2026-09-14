@@ -102,34 +102,4 @@ Add automated testing and deployment through GitHub Actions.
 
 Introduce automated validation and data-quality checks throughout the pipeline.
 
----
 
-## Engineering Decisions
-
-Several design decisions were intentionally made to keep the project realistic while avoiding unnecessary complexity.
-
-### Batch instead of real-time ingestion
-
-Flight data is collected periodically rather than every few minutes.
-
-For the current scale of four airports, real-time streaming infrastructure would add complexity without providing enough additional value.
-
-### Lambda instead of Spark / Glue
-
-AWS Lambda is sufficient for the expected data volume and allows transformations to remain lightweight and serverless.
-
-AWS Glue or Spark would become more appropriate if the pipeline expanded significantly in data volume or transformation complexity.
-
-### S3 as the raw source of truth
-
-Raw API responses are retained in S3 so data can be replayed if transformation logic changes.
-
-### Redshift for analytical workloads
-
-Amazon Redshift provides the analytical warehouse used to implement the Medallion Architecture and dimensional models.
-
-### Historical flight tracking
-
-Because flight attributes can change throughout the operational day, historical versions are retained rather than simply overwriting existing values.
-
-This enables analysis not only of the final state of a flight, but also of **how that flight changed over time**.
