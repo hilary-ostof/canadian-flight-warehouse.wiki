@@ -1,4 +1,34 @@
-# Python
+```text
+Language
+├── Python
+└── SQL
+
+AWS
+├── Amazon S3
+├── AWS Lambda
+├── Amazon EventBridge
+├── AWS Step Functions
+├── Amazon Redshift
+├── AWS IAM
+└── Amazon CloudWatch
+
+Data Engineering
+├── ETL / ELT
+├── Data Lake
+├── Data Warehouse
+├── Medallion Architecture
+├── Dimensional Modeling
+├── Star Schema
+├── SCD Type 2
+├── Batch Processing
+└── Data Quality
+
+Development
+├── Git
+└── GitHub
+```
+
+## Python
 
 Python is primarily used for extraction and data-processing logic.
 
@@ -25,7 +55,7 @@ boto3
 datetime
 ```
 
-# SQL
+## SQL
 
 SQL is used extensively inside Amazon Redshift for:
 
@@ -51,7 +81,7 @@ GROUP BY airport_code
 ORDER BY total_departures DESC;
 ```
 
-# AWS Services
+## AWS Services
 
 | Service                | Purpose                                        |
 | ---------------------- | ---------------------------------------------- |
@@ -65,7 +95,7 @@ ORDER BY total_departures DESC;
 
 The architecture intentionally uses serverless AWS components where possible to keep infrastructure relatively simple and cost-efficient.
 
-## S3 Data Lake
+### S3 Data Lake
 
 Amazon S3 acts as the **raw landing zone** for the project.
 
@@ -96,7 +126,7 @@ s3://canadian-airport-data/
 
 Partitioning the S3 keys by date and airport makes the raw data easier to navigate and process.
 
-## Amazon EventBridge
+### Amazon EventBridge
 
 EventBridge is responsible for triggering the pipeline on a schedule.
 
@@ -114,7 +144,7 @@ Transformation / Loading
 Redshift
 ```
 
-## AWS Step Functions
+### AWS Step Functions
 
 Step Functions coordinates the different stages of the pipeline and provides visibility into execution state.
 
