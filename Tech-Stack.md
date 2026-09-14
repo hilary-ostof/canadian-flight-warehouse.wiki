@@ -25,8 +25,6 @@ boto3
 datetime
 ```
 
----
-
 # SQL
 
 SQL is used extensively inside Amazon Redshift for:
@@ -67,7 +65,7 @@ ORDER BY total_departures DESC;
 
 The architecture intentionally uses serverless AWS components where possible to keep infrastructure relatively simple and cost-efficient.
 
-## 🪣 S3 Data Lake
+## S3 Data Lake
 
 Amazon S3 acts as the **raw landing zone** for the project.
 
