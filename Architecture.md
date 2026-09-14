@@ -136,4 +136,28 @@ The Gold layer supports analysis such as:
 * Peak operating hours
 * Domestic vs. international traffic
 
+Once the Gold layer is populated, the dataset can answer questions such as:
+
+**Which airport handles the most flights?**
+
+```text
+YYZ vs YVR vs YUL vs YYC
+```
+
+**Which airlines operate the most flights from major Canadian airports?**
+
+**Which airports experience the highest average departure delays?**
+
+**What percentage of flights are delayed or cancelled?**
+
+**Which hours of the day experience the highest flight volume?**
+
+**Are arrival delays or departure delays more significant?**
+
+**How does operational performance differ across airlines?**
+
+**How frequently does a flight's status change before departure?**
+
+These analyses demonstrate how raw operational data can be transformed into business-relevant information.
+
 
