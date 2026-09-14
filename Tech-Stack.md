@@ -107,15 +107,39 @@ Example structure:
 s3://canadian-airport-data/
 
 ├── flights/
-│   ├── year=2026/
-│   │   ├── month=09/
-│   │   │   ├── day=14/
-│   │   │   │   ├── airport=YUL/
-│   │   │   │   │   ├── departures/
-│   │   │   │   │   └── arrivals/
-│   │   │   │   ├── airport=YYZ/
-│   │   │   │   ├── airport=YVR/
-│   │   │   │   └── airport=YYC/
+│   ├── airport=YUL/
+│   │   ├── direction=departures/
+│   │   │   ├── year=2026/
+│   │   │   │   ├── month=09/
+│   │   │   │   │   ├── day=14/
+│   │   │   │   │   ├── day=15/
+│   │   │   │   │   └── ...
+│   │   │
+│   │   └── direction=arrivals/
+│   │       ├── year=2026/
+│   │       │   ├── month=09/
+│   │       │   │   ├── day=14/
+│   │       │   │   ├── day=15/
+│   │       │   │   └── ...
+│   │
+│   ├── airport=YYZ/
+│   │   ├── direction=departures/
+│   │   │   └── year=2026/
+│   │   │       └── month=09/
+│   │   │           └── day=14/
+│   │   │
+│   │   └── direction=arrivals/
+│   │       └── year=2026/
+│   │           └── month=09/
+│   │               └── day=14/
+│   │
+│   ├── airport=YYC/
+│   │   ├── direction=departures/
+│   │   └── direction=arrivals/
+│   │
+│   └── airport=YVR/
+│       ├── direction=departures/
+│       └── direction=arrivals/
 │
 ├── reference/
 │   ├── airports/
