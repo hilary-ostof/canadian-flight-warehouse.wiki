@@ -1,4 +1,4 @@
-## 🎯 Purpose & Objectives
+## Purpose & Objectives
 
 I started this project as part of my continued development toward a career in **Data Engineering**. Rather than focusing on individual tools or standalone scripts, my goal was to design and implement an **end-to-end cloud data pipeline** that reflects how data engineering problems are approached in a real-world environment.
 
